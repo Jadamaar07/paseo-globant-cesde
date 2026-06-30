@@ -1,0 +1,105 @@
+2026-06-29 21:28:42.737971-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "'admin' (USUARIOS_COPY_3_0: ""ROL"" TINYINT)"
+Data conversion error converting "'admin' (USUARIOS_COPY_3_0: ""ROL"" TINYINT)"; SQL statement:
+INSERT INTO "PUBLIC"."USUARIOS_COPY_3_0"("ID", U&"CONTRASE\00d1A", "CORREO", "NOMBRES", "ROL") OVERRIDING SYSTEM VALUE SELECT "ID", U&"CONTRASE\00d1A", "CORREO", "NOMBRES", "ROL" FROM "PUBLIC"."USUARIOS" [22018-240]
+2026-06-29 21:29:29.684047-05:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 21:29:29.803705-05:00 jdbc[4]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 21:29:50.043157-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 21:41:20.034883-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "'admin' (USUARIOS_COPY_3_0: ""ROL"" TINYINT)"
+Data conversion error converting "'admin' (USUARIOS_COPY_3_0: ""ROL"" TINYINT)"; SQL statement:
+INSERT INTO "PUBLIC"."USUARIOS_COPY_3_0"("ID", U&"CONTRASE\00d1A", "CORREO", "NOMBRES", "ROL") OVERRIDING SYSTEM VALUE SELECT "ID", U&"CONTRASE\00d1A", "CORREO", "NOMBRES", "ROL" FROM "PUBLIC"."USUARIOS" [22018-240]
+2026-06-29 22:06:51.790560-05:00 jdbc[6]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 22:06:51.907562-05:00 jdbc[6]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 22:08:40.774285-05:00 jdbc[6]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 22:09:48.348038-05:00 jdbc[5]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 22:13:55.321000-05:00 database: flush
+2026-06-29 22:13:55.321000-05:00 database: flush
+org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]" [50000-224]
+org.h2.message.DbException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.message.DbException.get(DbException.java:212)
+	at org.h2.message.DbException.convert(DbException.java:407)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.db.Store.lambda$new$0(Store.java:122)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.handleException(MVStore.java:1546)
+	at org.h2.mvstore.MVStore.panic(MVStore.java:371)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:291)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.MVStore$Builder.open(MVStore.java:2035)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.mvstore.db.Store.<init>(Store.java:133)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Database.<init>(Database.java:326)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.Engine.openSession(Engine.java:92)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.engine.Engine.openSession(Engine.java:222)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:343)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:125)
+	at org.h2.engine.Engine.createSession(Engine.java:201)
+	at org.h2.util.JdbcUtils.getConnection(JdbcUtils.java:288)
+	at org.h2.util.JdbcUtils.getConnection(JdbcUtils.java:270)
+	at org.h2.engine.SessionRemote.connectEmbeddedOrServer(SessionRemote.java:343)
+	at org.h2.tools.Shell.runTool(Shell.java:146)
+	at org.h2.tools.Shell.main(Shell.java:80)
+	at org.h2.jdbc.JdbcConnection.<init>(JdbcConnection.java:125)
+	at org.h2.util.JdbcUtils.getConnection(JdbcUtils.java:288)
+	at org.h2.util.JdbcUtils.getConnection(JdbcUtils.java:270)
+	at org.h2.tools.Shell.runTool(Shell.java:146)
+	at org.h2.tools.Shell.main(Shell.java:80)
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	... 18 more
+Caused by: org.h2.jdbc.JdbcSQLNonTransientException: Error General : "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]"
+General error: "org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]" [50000-224]
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:566)
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	at org.h2.message.DbException.getJdbcSQLException(DbException.java:489)
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	... 18 more
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+Caused by: org.h2.mvstore.MVStoreException: The file is locked: C:/Users/Admin/Documents/Script/PaseoGlobant/bd_paseo.mv.db [2.2.224/7]
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	at org.h2.mvstore.DataUtils.newMVStoreException(DataUtils.java:996)
+	... 12 more
+	at org.h2.mvstore.SingleFileStore.lockFileChannel(SingleFileStore.java:143)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:117)
+	at org.h2.mvstore.SingleFileStore.open(SingleFileStore.java:81)
+	at org.h2.mvstore.MVStore.<init>(MVStore.java:286)
+	... 12 more
+2026-06-29 22:25:46.596235-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 22:25:46.851581-05:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "admin"
+Data conversion error converting "admin" [22018-240]
+2026-06-29 22:28:32.730652-05:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLDataException: Conversión de datos fallida, convirtiendo "'admin' (USUARIOS_COPY_3_0: ""ROL"" TINYINT)"
+Data conversion error converting "'admin' (USUARIOS_COPY_3_0: ""ROL"" TINYINT)"; SQL statement:
+INSERT INTO "PUBLIC"."USUARIOS_COPY_3_0"("ID", U&"CONTRASE\00d1A", "CORREO", "NOMBRES", "ROL") OVERRIDING SYSTEM VALUE SELECT "ID", U&"CONTRASE\00d1A", "CORREO", "NOMBRES", "ROL" FROM "PUBLIC"."USUARIOS" [22018-240]
